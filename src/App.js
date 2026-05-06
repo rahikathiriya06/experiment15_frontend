@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 
 const API_LINK =
-  process.env.REACT_APP_API_URL || "http://localhost:5000";
+  process.env.REACT_APP_API_URL || "https://experiment15-backend.onrender.com/";
 
 function App() {
   const [backendMessage, setBackendMessage] = useState("");
